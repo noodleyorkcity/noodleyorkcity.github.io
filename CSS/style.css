@@ -1,13 +1,13 @@
 * {
   box-sizing: border-box;
 }
- 
+
 body {
   margin: 0;
   min-height: 100vh;
   font-family: Arial, sans-serif;
   color: #222;
-  background: #fff8f2;
+  background: white;
   display: flex;
   flex-direction: column;
 }
@@ -43,14 +43,8 @@ body {
   margin: 0 auto;
   padding: clamp(40px, 8vw, 90px) 0;
   display: grid;
-  place-items: center;
-}
-
-.profile-image {
-  display: block;
-  width: min(320px, 80vw);
-  height: auto;
-  margin: 0 auto 28px;
+  justify-items: center;
+  gap: 32px;
 }
 
 .links-card {
@@ -78,6 +72,14 @@ body {
   transform: translateY(-2px);
 }
 
+.profile-image {
+  display: block;
+  width: min(320px, 80vw);
+  height: 260px;
+  object-fit: cover;
+  object-position: center top;
+}
+
 .footer {
   padding: 20px;
   display: flex;
@@ -103,11 +105,12 @@ body {
   .homepage {
     width: min(100% - 24px, 700px);
     padding: 32px 0;
+    gap: 24px;
   }
 
   .profile-image {
     width: min(280px, 85vw);
-    margin-bottom: 22px;
+    height: 230px;
   }
 
   .links-card a {
