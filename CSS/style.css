@@ -14,7 +14,7 @@ body {
 
 .topnav {
   width: 100%;
-  background: #222;
+  background: #1685c7;
 }
 
 .navcontainer {
@@ -46,6 +46,13 @@ body {
   place-items: center;
 }
 
+.profile-image {
+  display: block;
+  width: min(320px, 80vw);
+  height: auto;
+  margin: 0 auto 28px;
+}
+
 .links-card {
   width: 100%;
   display: grid;
@@ -67,7 +74,7 @@ body {
 
 .links-card a:hover,
 .links-card a:focus {
-  background: #ffe1cc;
+  background: #d9f0ff;
   transform: translateY(-2px);
 }
 
@@ -76,7 +83,7 @@ body {
   display: flex;
   justify-content: center;
   gap: 24px;
-  background: #222;
+  background: #1685c7;
 }
 
 .footer a {
@@ -96,6 +103,11 @@ body {
   .homepage {
     width: min(100% - 24px, 700px);
     padding: 32px 0;
+  }
+
+  .profile-image {
+    width: min(280px, 85vw);
+    margin-bottom: 22px;
   }
 
   .links-card a {
